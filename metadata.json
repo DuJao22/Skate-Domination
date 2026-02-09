@@ -1,0 +1,9 @@
+{
+  "name": "SKATE-DOMINATION",
+  "description": "A social territory domination platform for skate crews. Own spots, mark sessions, and battle for the neighborhood.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
